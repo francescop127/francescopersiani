@@ -7,7 +7,11 @@
     "video": "https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-neon-lines-and-shapes-22004-large.mp4",
     "description": "Forging high-impact creative solutions.",
     "fullDescription": "A tech community and production house of 250+ artists merging Generative AI with classic Art Direction to redefine the content lifecycle.",
-    "tech": ["AI Strategy", "Art Direction", "Web3"],
+    "tech": [
+      "AI Strategy",
+      "Art Direction",
+      "Web3"
+    ],
     "color": "bg-electric-blue",
     "client": "Internal",
     "year": "2024"
@@ -20,7 +24,11 @@
     "video": "https://assets.mixkit.co/videos/preview/mixkit-abstract-animation-of-colorful-flowing-lines-21010-large.mp4",
     "description": "Psychedelic visual odyssey.",
     "fullDescription": "Brand identity system developed for the digital-first era. High-saturation motion graphics meet responsive design.",
-    "tech": ["GSAP", "Next.js", "Figma"],
+    "tech": [
+      "GSAP",
+      "Next.js",
+      "Figma"
+    ],
     "color": "bg-vibrant-cyan",
     "client": "Eco-System",
     "year": "2024"
@@ -33,9 +41,30 @@
     "video": "https://assets.mixkit.co/videos/preview/mixkit-futuristic-holographic-interface-animation-22007-large.mp4",
     "description": "Cyber-jungle survival.",
     "fullDescription": "Interactive spatial experience exploring digital solitude. Pushing the boundaries of what the browser can render in real-time.",
-    "tech": ["WebGPU", "WASM", "Rust"],
+    "tech": [
+      "WebGPU",
+      "WASM",
+      "Rust"
+    ],
     "color": "bg-hot-pink",
     "client": "Void Runner",
     "year": "2025"
+  },
+  {
+    "id": "p762819",
+    "title": "NEURAL JUNGLE",
+    "category": "AI / EXPERIMENTAL",
+    "image": "https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&q=80&w=1200",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-digital-animation-of-neon-lines-and-shapes-22004-large.mp4",
+    "description": "AI-powered visual exploration",
+    "fullDescription": "An experimental project merging neural networks with jungle aesthetics",
+    "tech": [
+      "Python",
+      "TensorFlow",
+      "React"
+    ],
+    "color": "bg-acid-lime",
+    "client": "PERSONAL",
+    "year": "2026"
   }
 ]
