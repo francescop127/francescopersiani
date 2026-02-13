@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>CREATIVE EXPEDITION | FP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            color: #fff;
+            overflow: hidden;
+            font-family: 'Montserrat', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .impact-font {
+          font-family: 'Anton', sans-serif;
+          text-transform: uppercase;
+        }
+        .jungle-font {
+          font-family: 'Playfair Display', serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .section-transition {
+          transition: transform 1s cubic-bezier(0.85, 0, 0.15, 1);
+        }
+        .rotating-badge {
+          animation: rotate 10s linear infinite;
+        }
+        @keyframes rotate {
+          from { transform: rotate(0deg); }
+          to { transform: rotate(360deg); }
+        }
+        /* Custom High-Saturation Colors */
+        .text-acid-lime { color: #ADFF00; }
+        .bg-acid-lime { background-color: #ADFF00; }
+        
+        .text-electric-blue { color: #2E5BFF; }
+        .bg-electric-blue { background-color: #2E5BFF; }
+        
+        .text-vibrant-cyan { color: #00F0FF; }
+        .bg-vibrant-cyan { background-color: #00F0FF; }
+
+        .text-blaze-orange { color: #FF5C00; }
+        .bg-blaze-orange { background-color: #FF5C00; }
+
+        .text-hot-pink { color: #FF00D6; }
+        .bg-hot-pink { background-color: #FF00D6; }
+        
+        .scribble {
+          position: absolute;
+          pointer-events: none;
+          opacity: 0.6;
+          z-index: 5;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.474.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
